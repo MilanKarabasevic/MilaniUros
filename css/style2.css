@@ -1,0 +1,39 @@
+.container-flex {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    width: 100%;
+    border: 2px solid white;
+}
+
+.container-flex-destinacije {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    width: 100%;
+    max-width: 600px;
+    border: 2px solid white;
+    gap: 10px;
+}
+
+.container-flex-destinacije img {
+    width: 100%;
+}
+
+.pozadina {
+    background-image: url("img/pozadina.jpg");
+    background-size: cover;
+}
+
+@media screen and (min-width: 600px) {
+    .container-flex {
+        flex-direction: row;
+    }
+
+    .container-flex-destinacije {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        max-width: 775px;
+        border: 2px solid green;
+    }
+}
